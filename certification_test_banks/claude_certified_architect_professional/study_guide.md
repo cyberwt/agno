@@ -1,6 +1,10 @@
 # Claude Certified Architect – Professional (CCAR-P) Study Guide
 
-A concise study guide for Anthropic's professional-tier architect certification. Based on the official **Claude Certified Architect – Professional Exam Guide (v1.0, effective July 2026)** plus third-party prep sources. Verify details against the official guide before scheduling — the exam guide is "subject to change without notice."
+A concise study guide for Anthropic's professional-tier architect certification.
+
+**Sources of truth:** the official certification page on the Anthropic Partner Academy — https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification — and the official **Claude Certified Architect – Professional Exam Guide (v1.0, Effective July 2026, exam code CCAR-P)** PDF downloadable from it: https://everpath-course-content.s3-accelerate.amazonaws.com/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1783542810/Claude+Certified+Architect+%E2%80%93+Professional+Exam+Guide.pdf
+
+All exam facts below (code, format, duration, passing score, fee, prerequisites, domains, weights, objectives, policies) are taken directly from that official exam guide. Verify against the current guide before scheduling — it is "subject to change without notice." Where a fact is not stated in official material, this guide says "Not published."
 
 ---
 
