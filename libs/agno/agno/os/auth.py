@@ -1,3 +1,4 @@
+from hmac import compare_digest
 from os import getenv
 from typing import List, Optional, Set
 
@@ -82,8 +83,8 @@ def get_authentication_dependency(settings: AgnoAPISettings):
 
         token = credentials.credentials
 
-        # Verify the token
-        if token != settings.os_security_key:
+        # Verify the token using a constant-time comparison to avoid timing side-channels
+        if not compare_digest(token, settings.os_security_key):
             raise HTTPException(status_code=401, detail="Invalid authentication token")
 
         return True
@@ -117,8 +118,8 @@ def validate_websocket_token(token: str, settings: AgnoAPISettings) -> bool:
     if not settings or not settings.os_security_key:
         return True
 
-    # Verify the token matches the configured security key
-    return token == settings.os_security_key
+    # Verify the token matches the configured security key using a constant-time comparison
+    return compare_digest(token, settings.os_security_key)
 
 
 def get_accessible_resources(request: Request, resource_type: str) -> Set[str]:

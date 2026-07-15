@@ -10,7 +10,6 @@ mdb_connection_string = (
     "mongodb+srv://mongoadmin:secret@cluster0.mongodb.net/?retryWrites=true&w=majority"
 )
 mdb_connection_string = "mongodb://mongoadmin:secret@localhost:27017/"
-mdb_connection_string = "mongodb+srv://willem_db_user:lpG81MnM8quLg3ZT@cluster0.8mthsqw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
 
 agent = Agent(
     model=OpenAIChat(
